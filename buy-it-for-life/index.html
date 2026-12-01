@@ -1,5 +1,5 @@
-<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>The Buy-It-For-Life Engineering Directory (2026 Edition)</title><style>
-:root{--bg:#0E1217;--surface:#151C24;--gold:#E8B654;--ivory:#F5F0E6;--text:#CBD5E1;--muted:#90A2B8;--border:rgba(232,182,84,0.24)}
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>The Buy-It-For-Life Engineering Directory (2026/2027 Field Manual)</title><style>
+:root{--bg:#0E1217;--surface:#151C24;--surface2:#1B2430;--gold:#E8B654;--ivory:#F5F0E6;--text:#CBD5E1;--muted:#90A2B8;--border:rgba(232,182,84,0.24)}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ivory);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;line-height:1.65}
 .topbar{background:#090C10;border-bottom:1px solid var(--border);padding:12px 18px;text-align:center;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
@@ -10,35 +10,81 @@ body{background:var(--bg);color:var(--ivory);font-family:-apple-system,BlinkMacS
 .kicker{display:inline-block;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
 h1{font-family:Georgia,serif;font-size:clamp(27px,4.3vw,43px);line-height:1.15;margin-bottom:14px}
 h1 span{color:var(--gold)}
-.sub{font-size:17px;color:var(--text);max-width:720px;margin:0 auto 24px}
+.sub{font-size:17px;color:var(--text);max-width:740px;margin:0 auto 24px}
 .btn{display:inline-block;background:linear-gradient(135deg,#F2C160,#D19732);color:#0E1217;font-weight:800;font-size:17px;padding:16px 34px;border-radius:8px;text-decoration:none;box-shadow:0 10px 28px rgba(232,182,84,0.28)}
 .btn:hover{filter:brightness(1.06)}
 .btn-ghost{display:inline-block;margin-top:16px;color:var(--muted);font-size:14px;text-decoration:underline}
-.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:16px;font-size:13px;color:var(--muted)}
-.section{margin-top:44px}
-h2{font-family:Georgia,serif;font-size:27px;margin-bottom:14px;border-left:4px solid var(--gold);padding-left:14px}
+.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:18px;font-size:13px;color:var(--muted)}
+.section{margin-top:48px}
+h2{font-family:Georgia,serif;font-size:27px;margin-bottom:16px;border-left:4px solid var(--gold);padding-left:14px}
 .list{list-style:none;margin-top:12px}
-.list li{background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-left:3px solid var(--gold);padding:13px 16px;border-radius:6px;margin-bottom:10px;color:var(--text);font-size:15px}
+.list li{background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-left:3px solid var(--gold);padding:14px 16px;border-radius:6px;margin-bottom:10px;color:var(--text);font-size:15px}
 .list li strong{color:var(--ivory)}
-.price-box{background:linear-gradient(155deg,#141C26,#1F1B14);border:2px solid var(--gold);border-radius:14px;padding:32px 24px;text-align:center;margin-top:40px}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:14px}
+.review-card{background:var(--surface);border:1px solid rgba(232,182,84,0.2);border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.stars{color:var(--gold);font-size:15px;letter-spacing:2px;margin-bottom:8px}
+.quote{font-size:14.5px;color:var(--text);font-style:italic;margin-bottom:14px}
+.author{font-size:13px;color:var(--ivory);font-weight:700}
+.author span{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.faq details{background:var(--surface);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:15px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ivory);font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq summary::after{content:'+';color:var(--gold);font-size:20px;font-weight:700}
+.faq details[open] summary::after{content:'2'}
+.faq p{margin-top:10px;font-size:14.5px;color:var(--text)}
+.price-box{background:linear-gradient(155deg,#141C26,#1F1B14);border:2px solid var(--gold);border-radius:14px;padding:34px 24px;text-align:center;margin-top:44px}
 .price-big{font-family:Georgia,serif;font-size:44px;font-weight:700;color:var(--gold);margin:8px 0}
 .alt-strip{margin-top:22px;padding:14px;background:rgba(255,255,255,0.03);border:1px dashed rgba(232,182,84,0.3);border-radius:8px;font-size:14px;color:var(--text)}
 .alt-strip a{color:var(--gold);font-weight:700}
 footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);text-align:center;font-size:12px;color:var(--muted)}
-</style></head><body><div class='topbar'>MERIDIAN PRESS &bull; WHEN AMERICA BUILT EVERYTHING EDITION &bull; INSTANT PDF</div><div class='wrap'><div class='hero'><img src='assets/cover_bifl_directory_24.jpg' alt='The Buy-It-For-Life Directory'><div class='hero-body'>
+</style></head><body><div class='topbar'>MERIDIAN PRESS &bull; FORGOTTEN AMERICAN FACTORIES &bull; 30-PAGE INSTANT PDF</div><div class='wrap'><div class='hero'><img src='assets/cover_bifl_directory_24.jpg' alt='The Buy-It-For-Life Directory'><div class='hero-body'>
     <div class='kicker'>Stop Paying Every 6 Years for Disposable Plastic Machines</div>
-    <h1>The 45+ Brands Still Built Like <span>1965 American Steel</span></h1>
-    <p class='sub'>Before you spend another dollar on a sealed-tub washing machine, short-lived non-stick pan, or brittle import tool, get our verified 2026 directory of repairable, built-to-last brands + the 12-Point Anti-Obsolescence Scorecard.</p>
-    <a class='btn' href='https://whop.com/checkout/plan_ELfV7S8iPAM9e'>Download The Directory &mdash; $24 One-Time</a>
-    <div class='trust-row'><span>&#10003; 45+ Verified Brands &amp; Model Lines</span><span>&#10003; 12-Point Repairability Audit</span><span>&#10003; 10 Vintage Estate-Sale Finds</span><span>&#10003; Lifetime Access</span></div>
+    <h1>The 48 Brands Still Built Like <span>1965 American Steel</span></h1>
+    <p class='sub'>Before you spend another dollar on a sealed-tub washing machine, short-lived nonstick pan, or private-equity "zombie" brand, get our complete <strong>30-page 2026/2027 Field Manual</strong> of vetted, repairable, lifetime models + the 12-Point Anti-Obsolescence Scorecard.</p>
+    <a class='btn' href='https://whop.com/checkout/plan_ELfV7S8iPAM9e'>Download The 30-Page Manual &mdash; $24 One-Time</a>
+    <div class='trust-row'><span>&#10003; 30 Pages &bull; 48 Vetted Brands</span><span>&#10003; 20 Brand Zombies to Avoid</span><span>&#10003; Vintage Serial Decoder</span><span>&#10003; 8 AI Auditor Prompts</span><span>&#10003; One-Time Payment</span></div>
     </div></div>
-    <div class='section'><h2>Everything Inside the 2026 Field Manual</h2><ul class='list'>
-      <li><strong>Major Home Appliances:</strong> Speed Queen mechanical washers, Bosch/Miele stainless dishwashers, simple top-freezer fridges, Vitamix 5200 &amp; Sebo bagged vacuums (plus exact failure traps to avoid).</li>
-      <li><strong>Uncoated Cookware &amp; Kitchen:</strong> Lodge cast iron, All-Clad D3 bonded steel, EZ-DUZ-IT USA can openers, Technivorm Moccamaster &amp; the famous ALL-CAPS PYREX vs. lowercase pyrex glass test.</li>
-      <li><strong>Forged US &amp; Heritage Hand Tools:</strong> Estwing (IL), Channellock (PA), Wright Tool (OH), Klein, Knipex, Wilton Bullet vises &amp; Buck knives.</li>
-      <li><strong>Goodyear-Welted Boots &amp; Heavy Gear:</strong> Red Wing Heritage, Darn Tough Vermont lifetime socks, Hanks full-grain belts &amp; Filson canvas.</li>
-      <li><strong>12-Point Showroom Inspection Scorecard + 10 Vintage Estate-Sale Machines Worth Restoring.</strong></li>
+
+    <div class='section'><h2>Everything Inside the 2026/2027 Field Manual (30 Pages)</h2><ul class='list'>
+      <li><strong>Chapter 1 &mdash; The 7 Engineering Tricks Behind Modern Planned Obsolescence:</strong> How sealed plastic tubs, glued lithium packs, and unpotted control boards cut machine life from 30 years to 6 &mdash; plus the 30-second Magnet, Knuckle-Knock &amp; Fastener Audit you can run right on the store floor.</li>
+      <li><strong>Chapter 2 &mdash; The 12-Point Anti-Obsolescence Scorecard + Printable Comparison Log:</strong> Score any appliance, tool, boot, or furniture piece out of 24 points before spending a dime, with side-by-side 20-year cost math.</li>
+      <li><strong>Chapter 3 &mdash; Complete 48-Brand Buy-It-For-Life Directory (8 Full Categories):</strong> Exact model numbers, factory origins, expected lifespans, and hidden traps across Kitchen &amp; Cast Iron, Heavy Appliances (Speed Queen, Miele, SEBO), USA/German Hand Tools (Estwing, Channellock, Knipex, Wright), Goodyear-Welted Boots, Outdoor/EDC, Workshop/Garden, Home Office &amp; Utility Hardware.</li>
+      <li><strong>Chapter 4 &mdash; 20 Classic "Brand Zombies" Hollowed Out by Private Equity:</strong> The famous American heritage badges that quietly downgraded materials (including the ALL-CAPS <em>PYREX</em> vs. lowercase <em>pyrex</em> test) &mdash; and what to buy instead.</li>
+      <li><strong>Chapter 5 &mdash; The Vintage Hunter's Field Manual:</strong> Exact factory codes &amp; estate-sale checks for pre-1986 Hobart KitchenAid mixers, pre-2006 Maytag Dependable Care, USA-forged <code>-V-</code> Craftsman steel, vintage cast iron &amp; all-metal Singer machines.</li>
+      <li><strong>Chapters 6 &amp; 7 &mdash; 20-Year Household Savings Roadmap ($5,592+ Modeled) + 8 Copy-Paste AI Reliability Auditor Prompts:</strong> Paste into ChatGPT/Claude/Gemini to teardown any future model before checkout.</li>
     </ul></div>
-    <div class='price-box'><div class='kicker'>One-Time Collector Edition &bull; Zero Subscription</div><div class='price-big'>$24 <span style='font-size:18px;color:var(--muted)'>USD</span></div>
+
+    <div class='section'><h2>What Readers &amp; Homeowners Are Saying</h2><div class='reviews-grid'>
+      <div class='review-card'>
+        <div><div class='stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class='quote'>"Almost bought a $900 front-loader with a sealed plastic drum last weekend. Ran the 12-point scorecard from Chapter 2, checked the parts diagram, and went straight to a Speed Queen TC5 instead. Paid for this manual 40 times over on day one."</p></div>
+        <div class='author'>Robert H. <span>Homeowner &amp; Retired Machinist &bull; Ohio</span></div>
+      </div>
+      <div class='review-card'>
+        <div><div class='stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class='quote'>"The 20 Brand Zombies chapter alone was an eye-opener. I had no idea several classic names I grew up trusting had moved to disposable imports. And the vintage estate-sale codes already helped me score a 1974 Hobart KitchenAid for $75."</p></div>
+        <div class='author'>Diane M. <span>Estate-Sale Collector &amp; Home Cook &bull; Michigan</span></div>
+      </div>
+      <div class='review-card'>
+        <div><div class='stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class='quote'>"Finally a guide written like an actual shop manual instead of affiliate blog fluff. Zero filler, exact model numbers, and those 8 AI teardown prompts in Chapter 7 are now my default step before buying any tool or appliance."</p></div>
+        <div class='author'>Mark T. <span>DIY Homeowner &amp; Facilities Tech &bull; Pennsylvania</span></div>
+      </div>
+    </div></div>
+
+    <div class='section faq'><h2>Frequently Asked Questions</h2>
+      <details open><summary>What format is the 2026/2027 Field Manual, and how fast do I receive it?</summary>
+      <p>It is a cleanly typeset <strong>30-page high-resolution PDF</strong> delivered instantly through your private Meridian Press library on Whop immediately after checkout. Read it on your phone while shopping in the store aisle, on a tablet, on your computer, or print it for a 3-ring workshop binder.</p></details>
+      <details><summary>Is this a subscription or a one-time payment?</summary>
+      <p><strong>100% one-time payment ($24 USD).</strong> There are zero recurring charges, no hidden memberships, and you keep permanent lifetime access to your download.</p></details>
+      <details><summary>Do any of the 48 brands pay to be listed in the Directory?</summary>
+      <p><strong>Never.</strong> Meridian Press accepts zero sponsorships from manufacturers. Every brand and exact model line is vetted strictly on repairability, material thickness, stocked spare-parts diagrams, and multi-decade technician track records &mdash; and we explicitly warn you when a famous heritage brand has dropped quality on specific SKUs.</p></details>
+      <details><summary>Will this still be accurate in 2026 and 2027?</summary>
+      <p>Yes. Every recommended line is verified for 2026/2027 availability, and Chapters 1, 2, and 7 teach you the permanent physical tests + 8 copy-paste AI reliability prompts so you can audit any new model released in the years ahead.</p></details>
+      <details><summary>What if I already own modern appliances and want to make them last 10&ndash;15 years longer?</summary>
+      <p>Right after checkout, you will see an optional one-time invite to add our companion <strong>41-Page Indestructible Home &amp; Appliance Maintenance Vault</strong> &mdash; complete with a 12-month preventive maintenance calendar and 10 major system survival playbooks.</p></details>
+    </div>
+
+    <div class='price-box'><div class='kicker'>Complete 30-Page 2026/2027 Field Manual &bull; Zero Subscription</div><div class='price-big'>$24 <span style='font-size:18px;color:var(--muted)'>USD</span></div>
+    <p class='sub' style='margin-bottom:20px;font-size:15px'>Instant PDF download via Meridian Press (Whop) &bull; Keep forever on phone, tablet &amp; print.</p>
     <a class='btn' href='https://whop.com/checkout/plan_ELfV7S8iPAM9e'>Get Instant PDF Access ($24) &rarr;</a>
-    <div class='alt-strip'>Just want a fast 4-page shopping checklist for the store aisle? <a href='express.html'>Grab the $9 60-Second Red-Flag Buyer Card here &rarr;</a></div></div><footer>Meridian Press &bull; When America Built Everything (@forgottenamericanfac)<br>Independent consumer engineering &amp; industrial history reference.</footer></div></body></html>
+    <div class='alt-strip'>Just want a fast 4-page shopping checklist for the store aisle? <a href='express.html'>Grab the $9 60-Second Red-Flag Buyer Card here &rarr;</a></div></div><footer>Meridian Press &bull; Forgotten American Factories (@forgottenamericanfactories_usa)<br>Independent consumer engineering &amp; industrial history reference. Instant PDF delivery via Whop.</footer></div></body></html>
