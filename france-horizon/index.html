@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Guide de l'Indépendance Énergétique & Économie Domestique 2026/2027 — Meridian Press</title>
+<meta name="description" content="Auditez vos factures d'énergie et protégez votre budget face à la fin de l'ARENH et l'inflation avec notre manuel pratique de 32 pages en français. $24 paiement unique.">
+<style>
+:root{
+  --bg:#090E17; --surface:#111A29; --surface2:#172235;
+  --gold:#E5BE67; --accent:#6BD5E1; --ivory:#F5F0E6;
+  --text:#CBD5E1; --muted:#94A3B8; --border:rgba(229,190,103,0.24);
+  --cta:#16A34A; --cta-dark:#15803D; --cta-glow:rgba(22,163,74,0.38);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ivory);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;line-height:1.65;padding-bottom:78px}
+.topbar{background:#060910;border-bottom:1px solid var(--border);padding:11px 16px;text-align:center;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:28px 20px 64px}
+.hero{background:linear-gradient(155deg,#0E1726 0%,#151B24 100%);border:1px solid var(--border);border-radius:16px;padding:34px 30px;box-shadow:0 24px 56px rgba(0,0,0,0.55)}
+.hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:34px;align-items:center}
+.kicker{display:inline-block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);padding:5px 11px;border-radius:5px;font-weight:700;margin-bottom:14px}
+h1{font-family:Georgia,serif;font-size:clamp(26px,3.8vw,40px);line-height:1.12;margin-bottom:14px;color:#fff}
+h1 span{color:var(--gold)}
+.sub{font-size:16px;color:var(--text);margin-bottom:22px}
+.hero-img{width:100%;border-radius:10px;border:1px solid var(--border);box-shadow:0 18px 40px rgba(0,0,0,0.55);display:block}
+.micro-proof{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--gold);font-weight:600;margin-bottom:18px}
+.trust-row{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:16px;font-size:12.5px;color:var(--muted)}
+.btn-cta{
+  display:inline-block;text-align:center;
+  background:linear-gradient(135deg,#22C55E 0%,var(--cta) 55%,var(--cta-dark) 100%);
+  color:#FFFFFF;font-weight:800;font-size:16.5px;letter-spacing:0.2px;
+  padding:16px 30px;border-radius:9px;text-decoration:none;
+  box-shadow:0 10px 28px var(--cta-glow);transition:transform .15s ease,filter .15s ease;
+}
+.btn-cta:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.cta-center{text-align:center;margin-top:26px}
+.cta-subnote{display:block;margin-top:9px;font-size:12.5px;color:var(--muted)}
+.section{margin-top:50px}
+h2{font-family:Georgia,serif;font-size:clamp(22px,3vw,29px);margin-bottom:16px;border-left:4px solid var(--gold);padding-left:14px;line-height:1.22;color:#fff}
+.lead{font-size:16px;color:var(--text);margin-bottom:18px}
+.id-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
+.id-card{background:var(--surface);border:1px solid rgba(255,255,255,0.08);border-left:3px solid var(--accent);border-radius:8px;padding:15px 16px;font-size:14.8px;color:var(--text)}
+.id-card strong{color:#fff}
+.mech-box{background:linear-gradient(155deg,#121C2C,#1A1916);border:1px solid var(--border);border-radius:12px;padding:26px 24px}
+.mech-box p{font-size:15.5px;color:var(--text);margin-bottom:13px}
+.mech-box p:last-child{margin-bottom:0}
+.mech-box strong{color:var(--ivory)}
+.list{list-style:none;margin-top:12px}
+.list li{background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-left:3px solid var(--gold);padding:15px 18px;border-radius:8px;margin-bottom:10px;color:var(--text);font-size:15px}
+.list li strong{color:#fff}
+.stack-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:26px 24px}
+.stack-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,0.08)}
+.stack-row:last-of-type{border-bottom:none}
+.stack-title{font-weight:700;color:#fff;font-size:15.5px}
+.stack-desc{font-size:13.8px;color:var(--muted);margin-top:3px}
+.stack-val{font-weight:800;color:var(--gold);white-space:nowrap;font-size:15px}
+.stack-total{margin-top:16px;padding-top:16px;border-top:1px dashed var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.strike{text-decoration:line-through;color:var(--muted);font-size:18px;margin-right:10px}
+.now-price{font-family:Georgia,serif;font-size:32px;font-weight:800;color:#4ADE80}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:14px}
+.review-card{background:var(--surface);border:1px solid rgba(229,190,103,0.2);border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.stars{color:var(--gold);font-size:15px;letter-spacing:2px;margin-bottom:8px}
+.quote{font-size:14.5px;color:var(--text);font-style:italic;margin-bottom:14px}
+.author{font-size:13px;color:var(--ivory);font-weight:700}
+.author span{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.auth-box{background:var(--surface2);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:24px;font-size:15px;color:var(--text)}
+.auth-box strong{color:#fff}
+.guar-box{background:linear-gradient(155deg,#0D2218,#111A29);border:2px solid rgba(34,197,94,0.45);border-radius:14px;padding:26px 24px;display:flex;gap:20px;align-items:center}
+.guar-badge{flex:0 0 74px;height:74px;border-radius:50%;background:rgba(34,197,94,0.14);border:2px solid #22C55E;display:grid;place-items:center;font-weight:900;font-size:18px;color:#4ADE80;text-align:center;line-height:1.05}
+.guar-box h3{font-family:Georgia,serif;font-size:21px;color:#fff;margin-bottom:6px}
+.guar-box p{font-size:14.5px;color:var(--text)}
+.price-box{background:linear-gradient(155deg,#101B2B,#1A1916);border:2px solid var(--gold);border-radius:16px;padding:36px 24px;text-align:center;margin-top:46px;box-shadow:0 20px 50px rgba(0,0,0,0.45)}
+.price-big{font-family:Georgia,serif;font-size:48px;font-weight:700;color:var(--gold);margin:8px 0}
+.price-big span{font-size:18px;color:var(--muted)}
+.faq details{background:var(--surface);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:15px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ivory);font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--gold);font-size:21px;font-weight:700;flex-shrink:0}
+.faq details[open] summary::after{content:'\2212'}
+.faq p{margin-top:10px;font-size:14.5px;color:var(--text)}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);text-align:center;font-size:12px;color:var(--muted)}
+.sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:99;background:rgba(9,14,23,0.96);backdrop-filter:blur(10px);border-top:1px solid var(--border);padding:10px 14px}
+.sticky-cta .btn-cta{width:100%;padding:14px 16px;font-size:15.5px}
+@media(max-width:780px){.hero{padding:22px 18px}.hero-grid{grid-template-columns:1fr;gap:22px}.btn-cta{width:100%}.guar-box{flex-direction:column;text-align:center}.sticky-cta{display:block}}
+</style>
+</head>
+<body>
+<div class="topbar">MERIDIAN PRESS &bull; FRANCE HORIZON &bull; MANUEL PDF 32 PAGES (FRANÇAIS)</div>
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">Pour les Foyers Français Face aux Factures d'Énergie &amp; à l'Érosion du Pouvoir d'Achat</div>
+        <h1>Reprenez le Contrôle de Vos <span>Factures d'Énergie &amp; Budget 2026/2027</span> en 15 Minutes</h1>
+        <div class="micro-proof">&#9733;&#9733;&#9733;&#9733;&#9733; &nbsp;Analyses fondées sur les données RTE, INSEE, Cour des comptes &amp; BCE</div>
+        <p class="sub">Fin de l'ARENH, hausses d'abonnements, options Tempo ou HP/HC mal calibrées : téléchargez le <strong>manuel pratique de 32 pages</strong> avec votre audit facture de 15 minutes, vos grilles d'épargne pédagogiques &amp; 8 prompts IA prêts à copier.</p>
+        <a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Oui &mdash; Je Veux un Accès Immédiat à Mon Manuel de 32 Pages ($24)</a>
+        <div class="trust-row"><span>&#10003; PDF 32 Pages en Français</span><span>&#10003; Audit Facture 15 Min</span><span>&#10003; 8 Prompts IA</span><span>&#10003; Garantie 30 Jours</span></div>
+      </div>
+      <div><img class="hero-img" src="assets/cover_france_horizon_24.jpg" alt="Le Guide de l'Indépendance Énergétique & Économie Domestique 2026/2027"></div>
+    </div>
+  </div>
+  <div class="section"><h2>Ce Manuel Pratique 2026/2027 Est Fait Pour Vous Si&hellip;</h2><div class="id-grid">
+        <div class="id-card"><strong>Vos factures d'électricité, de chauffage et d'assurance</strong> grignotent votre épargne chaque mois sans explication claire.</div>
+        <div class="id-card"><strong>Vous voulez savoir en 15 minutes</strong> si votre puissance Linky (kVA) et votre option tarifaire (Base, HP/HC, Tempo) vous font perdre des centaines d'euros.</div>
+        <div class="id-card"><strong>Vous cherchez des chiffres vérifiés (RTE, INSEE, Cour des comptes)</strong> plutôt que des débats anxiogènes de 3 minutes à la télévision.</div>
+        <div class="id-card"><strong>Vous souhaitez comparer objectivement</strong> solaire plug-and-play, isolation ciblée et enveloppes d'épargne courantes en France.</div>
+      </div></div>
+  <div class="section"><h2>Pourquoi les Hausses Silencieuses Vidangent Votre Budget (Et Comment Repérer les Fuites ce Soir)</h2><div class="mech-box">
+        <p><strong>Ce n'est pas un manque de rigueur budgétaire.</strong> Entre le TURPE, les accises, les options tarifaires mal adaptées et les frais cachés des contrats renouvelés par tacite reconduction, un foyer français moyen laisse filer 600 à 1 400 € par an sans le voir.</p>
+        <p>Ce manuel traduit la macroéconomie énergétique française en <strong>check-lists concrètes</strong> utilisables dès ce soir sur votre table de salon.</p>
+        <p><strong>Ce que ce guide n'est PAS :</strong> Meridian Press est un éditeur pédagogique, non un conseiller en gestion de patrimoine agréé AMF/ORIAS. Le Chapitre 1 vous offre un <strong>audit de 15 minutes</strong> applicable immédiatement.</p>
+      </div></div>
+  <div class="section"><h2>Au Sommaire du Manuel Pratique (32 Pages)</h2><p class="lead">Zéro blabla : chaque chapitre se termine par une action concrète réalisable dès demain matin :</p><ul class="list">
+        <li><strong>Chapitre 1 &mdash; Audit Facture Énergie en 15 Minutes (Quick Win) :</strong> Linky kVA, Base vs HP/HC vs Tempo, TURPE et diagnostic thermique express.</li>
+        <li><strong>Chapitre 2 &mdash; La Nouvelle Donne 2026/2027 (Après-ARENH &amp; Tarifs) :</strong> Comprendre le mécanisme réel des prix de l'électricité et anticiper les bascules.</li>
+        <li><strong>Chapitre 3 &mdash; Épargne &amp; Inflation (Approche Pédagogique) :</strong> Lire les frais réels (DIC) et structurer ses livrets et enveloppes sans jargon.</li>
+        <li><strong>Chapitre 4 &mdash; Chapitre Obstacles : Que Faire si les Tarifs Repartent à la Hausse ?</strong> Art. L.224-11, 4 modèles de courriers et autonomie énergétique progressive.</li>
+        <li><strong>Chapitre 5 &mdash; 8 Prompts IA Prêts à Copier + Fiches Imprimables 30 Jours :</strong> Auditez vos contrats, assurances et factures en 60 secondes avec ChatGPT ou Claude.</li>
+      </ul>
+    <div class="cta-center"><a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Je Télécharge Mon Guide Énergie &amp; Économie 2026/2027 ($24) &rarr;</a><span class="cta-subnote">Livraison PDF immédiate via Whop &bull; Paiement unique &bull; Garantie 30 jours</span></div>
+  </div>
+  <div class="section"><h2>Tout Ce Que Vous Débloquez Aujourd'hui</h2><div class="stack-box">
+        <div class="stack-row"><div><div class="stack-title">Le Guide de l'Indépendance Énergétique &amp; Économie 2026/2027 (32 Pages PDF)</div><div class="stack-desc">Manuel complet en français &mdash; lisible sur téléphone, tablette et imprimable.</div></div><div class="stack-val">$59 Valeur</div></div>
+        <div class="stack-row"><div><div class="stack-title">BONUS #1 : Grille d'Audit Facture EDF / Linky 15 Minutes</div><div class="stack-desc">Identifiez immédiatement les surcoûts de puissance et d'option tarifaire.</div></div><div class="stack-val">$24 Valeur</div></div>
+        <div class="stack-row"><div><div class="stack-title">BONUS #2 : 4 Modèles de Courriers de Contestation &amp; Renégociation</div><div class="stack-desc">Prêts à copier-coller pour contrats d'énergie et assurances.</div></div><div class="stack-val">$22 Valeur</div></div>
+        <div class="stack-row"><div><div class="stack-title">BONUS #3 : 8 Prompts IA d'Audit Budget &amp; Contrats Français</div><div class="stack-desc">Compatibles avec les versions gratuites de ChatGPT, Claude et Gemini.</div></div><div class="stack-val">$19 Valeur</div></div>
+      
+    <div class="stack-total"><div><strong>Valeur Totale :</strong></div><div><span class="strike">$124</span> <span class="now-price">$24</span></div></div>
+  </div></div>
+  <div class="section"><h2>Ce Qu'en Disent Nos Lecteurs</h2><div class="reviews-grid">
+        <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"L'audit Linky du chapitre 1 m'a permis d'ajuster mon abonnement et mon option tarifaire en 20 minutes : plus de 480 € économisés sur l'année."</p></div><div class="author">Julien V. <span>Ingénieur &bull; Lyon</span></div></div>
+        <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"Enfin un guide clair, sourcé et sans discours anxiogène. Les grilles sur la fin de l'ARENH et les 8 prompts IA sont redoutables d'efficacité."</p></div><div class="author">Sophie L. <span>Cadre &bull; Bordeaux</span></div></div>
+        <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"Clair comme un manuel technique. J'ai utilisé un des courriers pour renégocier mon assurance habitation la semaine même."</p></div><div class="author">Marc D. <span>Artisan &bull; Nantes</span></div></div>
+      </div>
+    <div class="cta-center"><a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Oui &mdash; Accéder Immédiatement au Manuel PDF ($24)</a></div>
+  </div>
+  <div class="section"><h2>Qui Publie Ce Manuel ?</h2><div class="auth-box"><strong>Édité par Meridian Press &mdash; Rédaction France Horizon (@francehorizondocs).</strong> Travail documentaire indépendant appuyé exclusivement sur les rapports publics (RTE, INSEE, Cour des comptes, BCE) &mdash; zéro sponsoring de fournisseur d'énergie ou de banque.</div></div>
+  <div class="section"><div class="guar-box"><div class="guar-badge">30-DAY<br>100%</div><div><h3>Garantie Satisfaction 100 % Pendant 30 Jours</h3><p>Téléchargez le manuel de 32 pages, réalisez l'audit de 15 minutes ce soir et testez les prompts IA pendant 30 jours complets. Si vous n'êtes pas pleinement satisfait, répondez simplement à votre e-mail de confirmation sous 30 jours pour un remboursement intégral.</p></div></div></div>
+  <div class="price-box">
+    <div class="kicker">Manuel Complet 32 Pages 2026/2027 + 3 Bonus &bull; PDF Immédiat</div>
+    <div class="price-big">$24 <span>USD</span></div>
+    <p class="sub" style="max-width:620px;margin:0 auto 22px">Un seul paiement de $24 USD &mdash; zéro abonnement, accès illimité à vie.</p>
+    <a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Oui &mdash; Débloquer Mon Accès PDF Immédiat ($24 Unique) &rarr;</a>
+    <span class="cta-subnote">&#128274; Livraison PDF immédiate via Whop &bull; Paiement unique &bull; Garantie 30 jours</span>
+  </div>
+  <div class="section faq"><h2>Questions Fréquentes</h2>
+        <details open><summary>Comment vais-je recevoir le manuel PDF ?</summary><p>Immédiatement après votre paiement dans votre espace privé Meridian Press sur Whop et par e-mail.</p></details>
+        <details><summary>S'agit-il d'un conseil financier ou fiscal personnalisé (AMF/ORIAS) ?</summary><p>Non &mdash; Meridian Press est un éditeur éducatif indépendant. Ce guide présente des repères pédagogiques et administratifs généraux.</p></details>
+        <details><summary>Est-ce un abonnement ou un paiement unique ?</summary><p><strong>Paiement unique de $24 USD</strong>, sans renouvellement automatique, avec garantie 30 jours.</p></details>
+      
+    <div class="cta-center" style="margin-top:28px"><a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Je Suis Prêt &mdash; Télécharger Mon Manuel ($24)</a></div>
+  </div>
+  <footer>Meridian Press &bull; France Horizon (@francehorizondocs)<br>Guide pédagogique indépendant d'économie domestique et d'énergie (hors conseil réglementé AMF/ORIAS). Livraison PDF via Whop.</footer>
+</div>
+<div class="sticky-cta"><a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Obtenir Mon Manuel 32 Pages ($24) &rarr;</a></div>
+</body>
+</html>

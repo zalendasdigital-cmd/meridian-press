@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Passenger & Aviation Safety Inside-the-Cockpit Manual (2026/2027) — Meridian Press</title>
+<meta name="description" content="32 years of airline captain insights on turbulence physics, weird cabin noises, aircraft redundancy, 90-second exit rules & DOT flyer rights. 31-page PDF — $24 one-time.">
+<style>
+:root{
+  --bg:#090E17; --surface:#111A29; --surface2:#172235;
+  --gold:#E5BE67; --accent:#6BD5E1; --ivory:#F5F0E6;
+  --text:#CBD5E1; --muted:#94A3B8; --border:rgba(229,190,103,0.24);
+  --cta:#16A34A; --cta-dark:#15803D; --cta-glow:rgba(22,163,74,0.38);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ivory);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;line-height:1.65;padding-bottom:78px}
+.topbar{background:#060910;border-bottom:1px solid var(--border);padding:11px 16px;text-align:center;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:28px 20px 64px}
+.hero{background:linear-gradient(155deg,#0E1726 0%,#151B24 100%);border:1px solid var(--border);border-radius:16px;padding:34px 30px;box-shadow:0 24px 56px rgba(0,0,0,0.55)}
+.hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:34px;align-items:center}
+.kicker{display:inline-block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);padding:5px 11px;border-radius:5px;font-weight:700;margin-bottom:14px}
+h1{font-family:Georgia,serif;font-size:clamp(26px,3.8vw,40px);line-height:1.12;margin-bottom:14px;color:#fff}
+h1 span{color:var(--gold)}
+.sub{font-size:16px;color:var(--text);margin-bottom:22px}
+.hero-img{width:100%;border-radius:10px;border:1px solid var(--border);box-shadow:0 18px 40px rgba(0,0,0,0.55);display:block}
+.micro-proof{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--gold);font-weight:600;margin-bottom:18px}
+.trust-row{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:16px;font-size:12.5px;color:var(--muted)}
+.btn-cta{
+  display:inline-block;text-align:center;
+  background:linear-gradient(135deg,#22C55E 0%,var(--cta) 55%,var(--cta-dark) 100%);
+  color:#FFFFFF;font-weight:800;font-size:16.5px;letter-spacing:0.2px;
+  padding:16px 30px;border-radius:9px;text-decoration:none;
+  box-shadow:0 10px 28px var(--cta-glow);transition:transform .15s ease,filter .15s ease;
+}
+.btn-cta:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.cta-center{text-align:center;margin-top:26px}
+.cta-subnote{display:block;margin-top:9px;font-size:12.5px;color:var(--muted)}
+.section{margin-top:50px}
+h2{font-family:Georgia,serif;font-size:clamp(22px,3vw,29px);margin-bottom:16px;border-left:4px solid var(--gold);padding-left:14px;line-height:1.22;color:#fff}
+.lead{font-size:16px;color:var(--text);margin-bottom:18px}
+.id-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
+.id-card{background:var(--surface);border:1px solid rgba(255,255,255,0.08);border-left:3px solid var(--accent);border-radius:8px;padding:15px 16px;font-size:14.8px;color:var(--text)}
+.id-card strong{color:#fff}
+.mech-box{background:linear-gradient(155deg,#121C2C,#1A1916);border:1px solid var(--border);border-radius:12px;padding:26px 24px}
+.mech-box p{font-size:15.5px;color:var(--text);margin-bottom:13px}
+.mech-box p:last-child{margin-bottom:0}
+.mech-box strong{color:var(--ivory)}
+.list{list-style:none;margin-top:12px}
+.list li{background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-left:3px solid var(--gold);padding:15px 18px;border-radius:8px;margin-bottom:10px;color:var(--text);font-size:15px}
+.list li strong{color:#fff}
+.stack-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:26px 24px}
+.stack-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,0.08)}
+.stack-row:last-of-type{border-bottom:none}
+.stack-title{font-weight:700;color:#fff;font-size:15.5px}
+.stack-desc{font-size:13.8px;color:var(--muted);margin-top:3px}
+.stack-val{font-weight:800;color:var(--gold);white-space:nowrap;font-size:15px}
+.stack-total{margin-top:16px;padding-top:16px;border-top:1px dashed var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.strike{text-decoration:line-through;color:var(--muted);font-size:18px;margin-right:10px}
+.now-price{font-family:Georgia,serif;font-size:32px;font-weight:800;color:#4ADE80}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:14px}
+.review-card{background:var(--surface);border:1px solid rgba(229,190,103,0.2);border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.stars{color:var(--gold);font-size:15px;letter-spacing:2px;margin-bottom:8px}
+.quote{font-size:14.5px;color:var(--text);font-style:italic;margin-bottom:14px}
+.author{font-size:13px;color:var(--ivory);font-weight:700}
+.author span{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.auth-box{background:var(--surface2);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:24px;font-size:15px;color:var(--text)}
+.auth-box strong{color:#fff}
+.guar-box{background:linear-gradient(155deg,#0D2218,#111A29);border:2px solid rgba(34,197,94,0.45);border-radius:14px;padding:26px 24px;display:flex;gap:20px;align-items:center}
+.guar-badge{flex:0 0 74px;height:74px;border-radius:50%;background:rgba(34,197,94,0.14);border:2px solid #22C55E;display:grid;place-items:center;font-weight:900;font-size:18px;color:#4ADE80;text-align:center;line-height:1.05}
+.guar-box h3{font-family:Georgia,serif;font-size:21px;color:#fff;margin-bottom:6px}
+.guar-box p{font-size:14.5px;color:var(--text)}
+.price-box{background:linear-gradient(155deg,#101B2B,#1A1916);border:2px solid var(--gold);border-radius:16px;padding:36px 24px;text-align:center;margin-top:46px;box-shadow:0 20px 50px rgba(0,0,0,0.45)}
+.price-big{font-family:Georgia,serif;font-size:48px;font-weight:700;color:var(--gold);margin:8px 0}
+.price-big span{font-size:18px;color:var(--muted)}
+.faq details{background:var(--surface);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:15px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ivory);font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--gold);font-size:21px;font-weight:700;flex-shrink:0}
+.faq details[open] summary::after{content:'\2212'}
+.faq p{margin-top:10px;font-size:14.5px;color:var(--text)}
+footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);text-align:center;font-size:12px;color:var(--muted)}
+.sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:99;background:rgba(9,14,23,0.96);backdrop-filter:blur(10px);border-top:1px solid var(--border);padding:10px 14px}
+.sticky-cta .btn-cta{width:100%;padding:14px 16px;font-size:15.5px}
+@media(max-width:780px){.hero{padding:22px 18px}.hero-grid{grid-template-columns:1fr;gap:22px}.btn-cta{width:100%}.guar-box{flex-direction:column;text-align:center}.sticky-cta{display:block}}
+</style>
+</head>
+<body>
+<div class="topbar">MERIDIAN PRESS &bull; CAPT. FRANK'S FLIGHT DECK &bull; 31-PAGE INSTANT PDF</div>
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">For Nervous Flyers, Frequent Travelers &amp; Aviation Fans Who Want Real Left-Seat Truth</div>
+        <h1>Eliminate Mid-Flight Panic With <span>32 Years of Airline Captain Insights</span> Before Your Next Boarding</h1>
+        <div class="micro-proof">&#9733;&#9733;&#9733;&#9733;&#9733; &nbsp;Grounded in FAA/EASA certification physics, ETOPS redundancy &amp; US DOT passenger rules</div>
+        <p class="sub">Stop gripping the armrest at every cabin chime, wing flex, or turbulence bump. Get Capt. Frank's <strong>31-page 2026/2027 Manual</strong> decoding every normal flight sound, turbulence physics, the 90-second exit check, DOT refund rights &amp; 8 AI travel prompts.</p>
+        <a class="btn-cta" href="https://whop.com/checkout/plan_7N6Ctgeo2bXsv">Yes &mdash; Give Me Instant Access to Capt. Frank's 31-Page Manual ($24)</a>
+        <div class="trust-row"><span>&#10003; 31-Page Instant PDF</span><span>&#10003; Cabin Sound Decoder</span><span>&#10003; DOT Refund Rights</span><span>&#10003; 30-Day Guarantee</span></div>
+      </div>
+      <div><img class="hero-img" src="assets/cover_capt_franks_24.jpg" alt="Inside the Cockpit Passenger & Aviation Safety Manual"></div>
+    </div>
+  </div>
+  <div class="section"><h2>This 2026/2027 Aviation Manual Is Built For You If&hellip;</h2><div class="id-grid">
+        <div class="id-card"><strong>Every sudden dip, engine thrust change, or barking sound beneath the cabin floor</strong> spikes your pulse during takeoff and cruise.</div>
+        <div class="id-card"><strong>You fly regularly for work or family</strong> and want the real engineering facts about wing flex, ETOPS redundancy, and severe turbulence.</div>
+        <div class="id-card"><strong>An airline canceled or delayed your flight</strong> and handed you a worthless voucher when federal DOT rules entitled you to a cash refund.</div>
+        <div class="id-card"><strong>You want a calm, 5-minute pre-boarding routine</strong> (seat choice, row-count exit habit, cabin dress code) straight from a 32-year airline captain.</div>
+      </div></div>
+  <div class="section"><h2>Why Generic 'Just Breathe' Advice Fails Nervous Flyers (And Why Engineering Clarity Works Instantly)</h2><div class="mech-box">
+        <p><strong>Fear of flying isn't irrational weakness &mdash; it's an information gap.</strong> When you hear the Airbus PTU "barking dog" pump, feel the 1,000-foot climb thrust reduction, or watch a 787 wing flex six feet in chop, an uninformed brain assumes failure.</p>
+        <p>Once you understand <strong>3.75G ultimate wing-load margins, triple-redundant hydraulics, and why turbulence is literally air behaving like a bowl of Jell-O</strong>, those exact same sounds turn into reassuring proof that every system is working normally.</p>
+        <p><strong>What this manual does NOT do:</strong> it is educational aviation literacy (not clinical therapy or official airline crew instruction). Chapter 1 gives you a <strong>5-Minute Pre-Boarding Audit</strong> you can read at the gate before your very next flight.</p>
+      </div></div>
+  <div class="section"><h2>Inside Capt. Frank's 31-Page 2026/2027 Manual</h2><p class="lead">Calm left-seat clarity &mdash; zero jargon, practical passenger checklists &amp; federal rights:</p><ul class="list">
+        <li><strong>Chapter 1 &mdash; The 5-Minute Pre-Boarding Seat &amp; Safety Audit (Quick Win):</strong> Exact seat zones for lowest turbulence feel, row-count habit &amp; normal-sound timeline.</li>
+        <li><strong>Chapter 2 &mdash; Wing-Flex, Turbulence Physics &amp; ETOPS Redundancy:</strong> Why modern airliners can lose an engine over the ocean and fly 3+ hours safely.</li>
+        <li><strong>Chapter 3 &mdash; The Weird Cabin Noise &amp; Go-Around Decoder:</strong> Plain-English guide to PTU pumps, flaps, condensation fog, spoilers, and aborted landings.</li>
+        <li><strong>Chapter 4 &mdash; The 90-Second Evacuation Rule &amp; U.S. DOT Passenger Rights:</strong> 14 CFR Parts 250/254/260 cash-refund rules, Montreal Convention &amp; 3-step escalation.</li>
+        <li><strong>Chapters 5&ndash;6 &mdash; Obstacles Playbook (Severe Turbulence, Diversions &amp; Tarmac Delays) + 8 AI Flight Prompts:</strong> Copy-paste prompts to check route weather &amp; draft instant airline refund claims.</li>
+      </ul>
+    <div class="cta-center"><a class="btn-cta" href="https://whop.com/checkout/plan_7N6Ctgeo2bXsv">I Want My Inside-the-Cockpit Aviation Manual ($24) &rarr;</a><span class="cta-subnote">Instant PDF delivery via Whop &bull; One-time payment &bull; 30-Day Guarantee</span></div>
+  </div>
+  <div class="section"><h2>Everything You Unlock Today (Complete Value Stack)</h2><div class="stack-box">
+        <div class="stack-row"><div><div class="stack-title">The Passenger &amp; Aviation Safety Inside-the-Cockpit Manual (31-Page PDF)</div><div class="stack-desc">Complete captain's aviation manual &mdash; keep offline on your phone during any flight.</div></div><div class="stack-val">$54 Value</div></div>
+        <div class="stack-row"><div><div class="stack-title">BONUS #1: Normal vs. Abnormal Cabin Sound Timeline Decoder</div><div class="stack-desc">Eliminates mystery noises from pushback to reverse thrust.</div></div><div class="stack-val">$22 Value</div></div>
+        <div class="stack-row"><div><div class="stack-title">BONUS #2: U.S. DOT &amp; Montreal Convention Passenger Rights Cheat Table</div><div class="stack-desc">Know exactly when airlines owe you cash refunds, meals, and baggage payouts.</div></div><div class="stack-val">$24 Value</div></div>
+        <div class="stack-row"><div><div class="stack-title">BONUS #3: 8 Copy-Paste AI Flight-Route &amp; Airline-Claim Prompts</div><div class="stack-desc">Draft statutory refund claims or audit seasonal route turbulence in 30 seconds.</div></div><div class="stack-val">$19 Value</div></div>
+      
+    <div class="stack-total"><div><strong>Total Real-World Value:</strong></div><div><span class="strike">$119</span> <span class="now-price">$24</span></div></div>
+  </div></div>
+  <div class="section"><h2>What Travelers Are Saying</h2><div class="reviews-grid">
+        <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"Read the cabin-sound decoder on my phone during boarding to Denver. When the climb thrust pulled back at 1,000 feet I actually smiled instead of panicking for the first time in 15 years."</p></div><div class="author">Emily R. <span>Marketing Director &bull; Chicago</span></div></div>
+        <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"Used the DOT Part 260 section and one of the AI claim prompts after a 5-hour cancellation &mdash; got a full $640 cash refund back to my card instead of an expiring voucher."</p></div><div class="author">Michael S. <span>Consultant &bull; Boston</span></div></div>
+        <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"Clear engineering, zero condescension, and fascinating cockpit insight. Best $24 I have ever spent before an international trip."</p></div><div class="author">Sandra G. <span>Architect &bull; Atlanta</span></div></div>
+      </div>
+    <div class="cta-center"><a class="btn-cta" href="https://whop.com/checkout/plan_7N6Ctgeo2bXsv">Yes &mdash; Send Me The 31-Page Captain's Guide ($24)</a></div>
+  </div>
+  <div class="section"><h2>Who Built This Manual?</h2><div class="auth-box"><strong>Published by Meridian Press &mdash; Aviation Desk of Capt. Frank's Flight Deck (@captfranksflightdeck).</strong> Grounded strictly in FAA/EASA certification standards, real airline Crew Resource Management (CRM) principles, and official US DOT passenger protection regulations.</div></div>
+  <div class="section"><div class="guar-box"><div class="guar-badge">30-DAY<br>100%</div><div><h3>The Meridian Press 30-Day No-Questions-Asked Guarantee</h3><p>Download the 31-page Captain's Manual, keep it offline on your phone for your next flight, and test the DOT rights guide and AI prompts for 30 full days. If it doesn't make you a calmer, sharper traveler, reply to your receipt email within 30 days for a 100% refund.</p></div></div></div>
+  <div class="price-box">
+    <div class="kicker">Complete 31-Page 2026/2027 Manual + All 3 Bonuses &bull; Instant PDF</div>
+    <div class="price-big">$24 <span>USD</span></div>
+    <p class="sub" style="max-width:620px;margin:0 auto 22px">One single $24 payment unlocks the complete 31-page manual, cabin sound decoder, DOT rights table &amp; 8 AI prompts forever.</p>
+    <a class="btn-cta" href="https://whop.com/checkout/plan_7N6Ctgeo2bXsv">Yes &mdash; Unlock Instant PDF Access Now ($24 One-Time) &rarr;</a>
+    <span class="cta-subnote">&#128274; Instant PDF delivery via Whop &bull; One-time payment &bull; 30-Day Guarantee</span>
+  </div>
+  <div class="section faq"><h2>Frequently Asked Questions</h2>
+        <details open><summary>Can I read this offline in Airplane Mode during my flight?</summary><p><strong>Yes!</strong> It is a clean, lightweight 31-page PDF you save directly to your phone, iPad, or Kindle immediately after checkout on Whop.</p></details>
+        <details><summary>Is this medical therapy for severe phobia?</summary><p>No &mdash; this is an educational aviation engineering, safety, and passenger-rights guide. For severe clinical anxiety, always consult a licensed mental-health professional.</p></details>
+        <details><summary>Is this a subscription or a one-time payment?</summary><p><strong>100% one-time payment ($24 USD)</strong> with lifetime access and our 30-day guarantee.</p></details>
+      
+    <div class="cta-center" style="margin-top:28px"><a class="btn-cta" href="https://whop.com/checkout/plan_7N6Ctgeo2bXsv">I'm Ready &mdash; Download My Aviation Manual ($24)</a></div>
+  </div>
+  <footer>Meridian Press &bull; Capt. Frank's Flight Deck (@captfranksflightdeck)<br>Educational aviation literacy &amp; passenger rights reference. Instant PDF delivery via Whop.</footer>
+</div>
+<div class="sticky-cta"><a class="btn-cta" href="https://whop.com/checkout/plan_7N6Ctgeo2bXsv">Get Capt. Frank's 31-Page Manual ($24) &rarr;</a></div>
+</body>
+</html>
