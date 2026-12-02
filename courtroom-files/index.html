@@ -1,88 +1,276 @@
-<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>The Small-Print Defense Playbook (2026/2027 Field Manual)</title><style>
-:root{--bg:#0B1018;--surface:#131B27;--gold:#E8B654;--ivory:#F5F0E6;--text:#CBD5E1;--muted:#90A2B8;--border:rgba(232,182,84,0.24)}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Small-Print Defense Playbook (2026/2027 Field Manual) — Meridian Press</title>
+<meta name="description" content="12 copy-paste consumer dispute letters, 50-state Small-Claims limits, 5-Level Corporate Escalation Ladder & 8 AI clause prompts. 28-page PDF — $24 one-time.">
+<style>
+:root{
+  --bg:#090E17; --surface:#111A29; --surface2:#172235;
+  --gold:#E5BE67; --accent:#E8B654; --ivory:#F5F0E6;
+  --text:#CBD5E1; --muted:#94A3B8; --border:rgba(229,190,103,0.24);
+  --cta:#16A34A; --cta-dark:#15803D; --cta-glow:rgba(22,163,74,0.38);
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ivory);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;line-height:1.65}
-.topbar{background:#070A10;border-bottom:1px solid var(--border);padding:12px 18px;text-align:center;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
-.wrap{max-width:960px;margin:0 auto;padding:34px 20px 68px}
-.hero{background:linear-gradient(160deg,#111926,#1B1914);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 24px 56px rgba(0,0,0,0.55)}
-.hero img{width:100%;display:block;border-bottom:1px solid var(--border)}
-.hero-body{padding:32px 28px 36px;text-align:center}
-.kicker{display:inline-block;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
-h1{font-family:Georgia,serif;font-size:clamp(27px,4.3vw,43px);line-height:1.15;margin-bottom:14px}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ivory);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;line-height:1.65;padding-bottom:78px}
+.topbar{background:#060910;border-bottom:1px solid var(--border);padding:11px 16px;text-align:center;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.wrap{max-width:1020px;margin:0 auto;padding:28px 20px 64px}
+
+/* Block 1: 2-Column Hero Above the Fold */
+.hero{background:linear-gradient(155deg,#0E1726 0%,#151B24 100%);border:1px solid var(--border);border-radius:16px;padding:34px 30px;box-shadow:0 24px 56px rgba(0,0,0,0.55)}
+.hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:34px;align-items:center}
+.kicker{display:inline-block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);padding:5px 11px;border-radius:5px;font-weight:700;margin-bottom:14px}
+h1{font-family:Georgia,serif;font-size:clamp(26px,3.8vw,41px);line-height:1.12;margin-bottom:14px;color:#fff}
 h1 span{color:var(--gold)}
-.sub{font-size:17px;color:var(--text);max-width:740px;margin:0 auto 24px}
-.btn{display:inline-block;background:linear-gradient(135deg,#F2C160,#D19732);color:#0B1018;font-weight:800;font-size:17px;padding:16px 34px;border-radius:8px;text-decoration:none;box-shadow:0 10px 28px rgba(232,182,84,0.28)}
-.btn:hover{filter:brightness(1.06)}
-.btn-ghost{display:inline-block;margin-top:16px;color:var(--muted);font-size:14px;text-decoration:underline}
-.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:18px;font-size:13px;color:var(--muted)}
-.section{margin-top:48px}
-h2{font-family:Georgia,serif;font-size:27px;margin-bottom:16px;border-left:4px solid var(--gold);padding-left:14px}
+.sub{font-size:16px;color:var(--text);margin-bottom:22px}
+.hero-img{width:100%;border-radius:10px;border:1px solid var(--border);box-shadow:0 18px 40px rgba(0,0,0,0.55);display:block}
+.micro-proof{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--gold);font-weight:600;margin-bottom:18px}
+.trust-row{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:16px;font-size:12.5px;color:var(--muted)}
+.trust-row span{display:inline-flex;align-items:center;gap:5px}
+
+/* Reserved Green CTA Button (1st Person) */
+.btn-cta{
+  display:inline-block;width:auto;text-align:center;
+  background:linear-gradient(135deg,#22C55E 0%,var(--cta) 55%,var(--cta-dark) 100%);
+  color:#FFFFFF;font-weight:800;font-size:16.5px;letter-spacing:0.2px;
+  padding:16px 30px;border-radius:9px;text-decoration:none;
+  box-shadow:0 10px 28px var(--cta-glow);
+  transition:transform .15s ease,filter .15s ease;
+}
+.btn-cta:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.cta-center{text-align:center;margin-top:26px}
+.cta-subnote{display:block;margin-top:9px;font-size:12.5px;color:var(--muted)}
+
+/* Sections */
+.section{margin-top:50px}
+h2{font-family:Georgia,serif;font-size:clamp(22px,3vw,29px);margin-bottom:16px;border-left:4px solid var(--gold);padding-left:14px;line-height:1.22;color:#fff}
+.lead{font-size:16px;color:var(--text);margin-bottom:18px}
+
+/* Block 2: Identification */
+.id-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}
+.id-card{background:var(--surface);border:1px solid rgba(255,255,255,0.08);border-left:3px solid var(--accent);border-radius:8px;padding:15px 16px;font-size:14.8px;color:var(--text)}
+.id-card strong{color:#fff}
+
+/* Block 3: Mechanism & Remove Blame */
+.mech-box{background:linear-gradient(155deg,#121C2C,#1A1916);border:1px solid var(--border);border-radius:12px;padding:26px 24px}
+.mech-box p{font-size:15.5px;color:var(--text);margin-bottom:13px}
+.mech-box p:last-child{margin-bottom:0}
+.mech-box strong{color:var(--ivory)}
+
+/* Block 4: Inside Chapters */
 .list{list-style:none;margin-top:12px}
-.list li{background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-left:3px solid var(--gold);padding:14px 16px;border-radius:6px;margin-bottom:10px;color:var(--text);font-size:15px}
-.list li strong{color:var(--ivory)}
+.list li{background:var(--surface);border:1px solid rgba(255,255,255,0.07);border-left:3px solid var(--gold);padding:15px 18px;border-radius:8px;margin-bottom:10px;color:var(--text);font-size:15px}
+.list li strong{color:#fff}
+
+/* Block 5: Value Stack & Bonuses */
+.stack-box{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:26px 24px}
+.stack-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,0.08)}
+.stack-row:last-of-type{border-bottom:none}
+.stack-title{font-weight:700;color:#fff;font-size:15.5px}
+.stack-desc{font-size:13.8px;color:var(--muted);margin-top:3px}
+.stack-val{font-weight:800;color:var(--gold);white-space:nowrap;font-size:15px}
+.stack-total{margin-top:16px;padding-top:16px;border-top:1px dashed var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.strike{text-decoration:line-through;color:var(--muted);font-size:18px;margin-right:10px}
+.now-price{font-family:Georgia,serif;font-size:32px;font-weight:800;color:#4ADE80}
+
+/* Block 6: Reviews */
 .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:14px}
-.review-card{background:var(--surface);border:1px solid rgba(232,182,84,0.2);border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.review-card{background:var(--surface);border:1px solid rgba(229,190,103,0.2);border-radius:10px;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
 .stars{color:var(--gold);font-size:15px;letter-spacing:2px;margin-bottom:8px}
 .quote{font-size:14.5px;color:var(--text);font-style:italic;margin-bottom:14px}
 .author{font-size:13px;color:var(--ivory);font-weight:700}
 .author span{display:block;font-weight:400;color:var(--muted);font-size:12px}
+
+/* Block 7: Authority */
+.auth-box{background:var(--surface2);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:24px;font-size:15px;color:var(--text)}
+.auth-box strong{color:#fff}
+
+/* Block 8: 30-Day Guarantee */
+.guar-box{background:linear-gradient(155deg,#0D2218,#111A29);border:2px solid rgba(34,197,94,0.45);border-radius:14px;padding:26px 24px;display:flex;gap:20px;align-items:center}
+.guar-badge{flex:0 0 74px;height:74px;border-radius:50%;background:rgba(34,197,94,0.14);border:2px solid #22C55E;display:grid;place-items:center;font-weight:900;font-size:18px;color:#4ADE80;text-align:center;line-height:1.05}
+.guar-box h3{font-family:Georgia,serif;font-size:21px;color:#fff;margin-bottom:6px}
+.guar-box p{font-size:14.5px;color:var(--text)}
+
+/* Block 9: Final Price Box (Zero $9 Cannibalization) */
+.price-box{background:linear-gradient(155deg,#101B2B,#1A1916);border:2px solid var(--gold);border-radius:16px;padding:36px 24px;text-align:center;margin-top:46px;box-shadow:0 20px 50px rgba(0,0,0,0.45)}
+.price-big{font-family:Georgia,serif;font-size:48px;font-weight:700;color:var(--gold);margin:8px 0}
+.price-big span{font-size:18px;color:var(--muted)}
+
+/* Block 10: FAQ */
 .faq details{background:var(--surface);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:15px 18px;margin-bottom:10px}
-.faq summary{cursor:pointer;font-weight:700;color:var(--ivory);font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center}
-.faq summary::after{content:'+';color:var(--gold);font-size:20px;font-weight:700}
-.faq details[open] summary::after{content:'2'}
+.faq summary{cursor:pointer;font-weight:700;color:var(--ivory);font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--gold);font-size:21px;font-weight:700;flex-shrink:0}
+.faq details[open] summary::after{content:'\2212'}
 .faq p{margin-top:10px;font-size:14.5px;color:var(--text)}
-.price-box{background:linear-gradient(155deg,#131D2B,#1E1A13);border:2px solid var(--gold);border-radius:14px;padding:34px 24px;text-align:center;margin-top:44px}
-.price-big{font-family:Georgia,serif;font-size:44px;font-weight:700;color:var(--gold);margin:8px 0}
-.alt-strip{margin-top:22px;padding:14px;background:rgba(255,255,255,0.03);border:1px dashed rgba(232,182,84,0.3);border-radius:8px;font-size:14px;color:var(--text)}
-.alt-strip a{color:var(--gold);font-weight:700}
+
 footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);text-align:center;font-size:12px;color:var(--muted)}
-</style></head><body><div class='topbar'>MERIDIAN PRESS &bull; THE COURTROOM FILES EDITION &bull; 28-PAGE INSTANT PDF</div><div class='wrap'><div class='hero'><img src='assets/cover_small_print_playbook_24.jpg' alt='The Small-Print Defense Playbook'><div class='hero-body'>
-    <div class='kicker'>Stop Losing Money to Buried Clauses &amp; Tier-1 Support Walls</div>
-    <h1>Fight Back Against Corporate Fine Print <span>Without $500/Hr Legal Fees</span></h1>
-    <p class='sub'>Corporations bet 97% of consumers will quit after two phone calls. Get our complete <strong>28-page 2026/2027 Field Manual</strong> with 12 copy-paste dispute &amp; opt-out letters, our step-by-step Small-Claims winning playbook, 50-state filing limits &amp; 8 AI legal-clause prompts.</p>
-    <a class='btn' href='https://whop.com/checkout/plan_0ZMM7YuvI7a16'>Download The 28-Page Playbook &mdash; $24 One-Time</a>
-    <div class='trust-row'><span>&#10003; 28 Pages &bull; 12 Copy-Paste Letters</span><span>&#10003; 50-State Small-Claims Caps</span><span>&#10003; 5-Level Escalation Ladder</span><span>&#10003; 8 AI Auditor Prompts</span><span>&#10003; One-Time Payment</span></div>
-    </div></div>
 
-    <div class='section'><h2>Everything Inside the 2026/2027 Field Manual (28 Pages)</h2><ul class='list'>
-      <li><strong>Chapter 1 &mdash; The 10 Deadliest Fine-Print Traps Decoded:</strong> Forced arbitration, evergreen auto-renewals, distant venue, illegal Magnuson-Moss warranty "void" stickers, and the 60-second <code>Ctrl+F</code> 7-word audit.</li>
-      <li><strong>Chapter 2 &mdash; The Paper-Trail Protocol:</strong> How to build Exhibit A&ndash;E documentation like a trial paralegal so executive dispute desks settle fast.</li>
-      <li><strong>Chapter 3 &mdash; 12 Ready-to-Send Letters (12 Full Pages):</strong> Binding Arbitration 30-Day Opt-Out, Magnuson-Moss Warranty Demand, Fair Credit Billing Act Dispute, FDCPA Debt Validation, Security Deposit Demand, Auto-Renewal Refund, Insurance Appeal, 14-Day Small-Claims Demand, Late Freelancer Invoice, Hospital CPT Audit, DMCA Notice &amp; Regulator Filing Cover.</li>
-      <li><strong>Chapters 4 &amp; 5 &mdash; Winning Small-Claims Court &amp; The 5-Level Corporate Escalation Ladder:</strong> Exact 90-second judge-ready opening script, how to reach executive offices &amp; CFPB/FTC/State AG portals, plus post-judgment collection basics.</li>
-      <li><strong>Chapters 6 &amp; 7 + Appendices A&ndash;C:</strong> Creator/Patent IP basics, <strong>8 copy-paste AI contract-auditor prompts</strong>, <strong>50-state Small-Claims dollar limits &amp; written-contract windows</strong>, and a printable 21-Day Recovery Tracker.</li>
-    </ul></div>
+/* Sticky Mobile Bottom CTA Bar */
+.sticky-cta{
+  display:none;position:fixed;left:0;right:0;bottom:0;z-index:99;
+  background:rgba(9,14,23,0.96);backdrop-filter:blur(10px);
+  border-top:1px solid var(--border);padding:10px 14px;
+}
+.sticky-cta .btn-cta{width:100%;padding:14px 16px;font-size:15.5px}
 
-    <div class='section'><h2>What Readers Are Saying</h2><div class='reviews-grid'>
-      <div class='review-card'>
-        <div><div class='stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p class='quote'>"Used Letter #05 (Security Deposit Demand) via certified mail after my old property manager ghosted me for 45 days. Got a full $1,850 check in the mail six days later without ever stepping foot in court."</p></div>
-        <div class='author'>Daniel R. <span>Software Engineer &bull; Texas</span></div>
-      </div>
-      <div class='review-card'>
-        <div><div class='stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p class='quote'>"A dealership tried to void my powertrain warranty because I changed my own oil. Handed them Letter #02 citing Magnuson-Moss and the service manager approved the $2,400 repair the next morning."</p></div>
-        <div class='author'>Kevin L. <span>Small Business Owner &bull; Illinois</span></div>
-      </div>
-      <div class='review-card'>
-        <div><div class='stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p class='quote'>"The 50-state small-claims chart, Exhibit A&ndash;E binder structure, and the 8 AI prompts make this feel like a $199 legal-literacy workshop packed into a super clean 28-page PDF."</p></div>
-        <div class='author'>Rachel S. <span>Independent Consultant &bull; North Carolina</span></div>
-      </div>
-    </div></div>
+@media(max-width:780px){
+  .hero{padding:22px 18px}
+  .hero-grid{grid-template-columns:1fr;gap:22px}
+  .btn-cta{width:100%}
+  .guar-box{flex-direction:column;text-align:center}
+  .sticky-cta{display:block}
+}
+</style>
+</head>
+<body>
+<div class="topbar">MERIDIAN PRESS &bull; THE COURTROOM FILES &bull; 28-PAGE 2026/2027 INSTANT PDF</div>
 
-    <div class='section faq'><h2>Frequently Asked Questions</h2>
-      <details open><summary>What format is the Playbook, and when do I get access?</summary>
-      <p>It is a cleanly formatted <strong>28-page instant-download PDF</strong> delivered immediately inside your private Meridian Press library on Whop. Copy-paste any of the 12 letters directly from the PDF or print pages for your home office binder.</p></details>
-      <details><summary>Is this formal legal advice or a substitute for an attorney?</summary>
-      <p>No &mdash; Meridian Press is an educational publisher, not a law firm. This Playbook teaches everyday consumer documentation, statutory self-help letters, and contract literacy. For complex, criminal, or high-value disputes, always consult a licensed attorney in your state.</p></details>
-      <details><summary>Is this a one-time payment or a monthly subscription?</summary>
-      <p><strong>100% one-time payment ($24 USD).</strong> Zero recurring billing, lifetime access to your PDF.</p></details>
-      <details><summary>Does it cover all 50 US states for Small-Claims Court?</summary>
-      <p>Yes! Appendix A includes a full 50-state reference table of typical small-claims dollar caps and written-contract filing windows alongside the exact federal agency portals (CFPB, FTC, DOT, FCC).</p></details>
-      <details><summary>What if I want pre-signing checklists for leases, contractors, cars &amp; job offers?</summary>
-      <p>Right after checkout, you will receive an optional one-time invite to add our companion <strong>41-Page Contract Shield &amp; Evidence Vault</strong> containing 15 full contract checklists and 25 copy-paste balanced redline clauses.</p></details>
+<div class="wrap">
+  <!-- BLOCK 1: ABOVE THE FOLD HERO -->
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">For Everyday Consumers Tired of Buried Clauses &amp; Tier-1 Support Walls</div>
+        <h1>Fight Back Against Corporate Fine Print <span>Without $500/Hr Legal Fees</span></h1>
+        <div class="micro-proof">&#9733;&#9733;&#9733;&#9733;&#9733; &nbsp;Used by homeowners, renters, freelancers &amp; drivers across all 50 US states</div>
+        <p class="sub">Corporations bet 97% of customers will give up after two scripted phone calls. Get the <strong>28-page 2026/2027 Field Manual</strong> with 12 ready-to-send statutory dispute letters, our Small-Claims playbook, 50-state filing caps &amp; 8 AI clause-scanner prompts.</p>
+        <a class="btn-cta" href="https://whop.com/checkout/plan_0ZMM7YuvI7a16">Yes &mdash; Give Me Instant Access to The 12 Dispute Letters ($24)</a>
+        <div class="trust-row"><span>&#10003; 28-Page Instant PDF</span><span>&#10003; 12 Copy-Paste Letters</span><span>&#10003; All 50 US States</span><span>&#10003; 30-Day Guarantee</span></div>
+      </div>
+      <div>
+        <img class="hero-img" src="assets/cover_small_print_playbook_24.jpg" alt="The Small-Print Defense Playbook 2026/2027 Field Manual">
+      </div>
     </div>
+  </div>
 
-    <div class='price-box'><div class='kicker'>Complete 28-Page 2026/2027 Field Manual &bull; Zero Subscription</div><div class='price-big'>$24 <span style='font-size:18px;color:var(--muted)'>USD</span></div>
-    <a class='btn' href='https://whop.com/checkout/plan_0ZMM7YuvI7a16'>Get Instant PDF Access ($24) &rarr;</a>
-    <div class='alt-strip'>Just want a fast 6-page desk reference before your next signature? <a href='express.html'>Grab the $9 60-Second Contract Red-Flag Card here &rarr;</a></div></div><footer>Meridian Press &bull; The Courtroom Files (@thecourtroomfilesusa)<br>Educational self-help &amp; consumer documentation reference only (not legal advice). Instant PDF delivery via Whop.</footer></div></body></html>
+  <!-- BLOCK 2: IDENTIFICATION -->
+  <div class="section">
+    <h2>This 2026/2027 Field Manual Is Built For You If&hellip;</h2>
+    <div class="id-grid">
+      
+      <div class="id-card"><strong>A landlord, insurer, airline, or dealership denied your claim</strong> using vague fine print and left you stuck on hold with Tier-1 chat bots.</div>
+      <div class="id-card"><strong>You're staring at a $500&ndash;$5,000 dispute</strong> &mdash; too big to swallow, yet too small to pay an attorney a $3,000 retainer.</div>
+      <div class="id-card"><strong>A company tried to void your warranty</strong> or lock you into a sneaky auto-renewal using clauses that violate federal consumer statutes.</div>
+      <div class="id-card"><strong>You want exact statutory wording ready to copy-paste</strong> (Magnuson-Moss, FCBA, FDCPA, certified-mail demand letters) in 10 minutes flat.</div>
+      <div class="id-card"><strong>You want to audit leases, car contracts &amp; job offers</strong> in 60 seconds before signing &mdash; instead of discovering traps a year later.</div>
+    
+    </div>
+  </div>
+
+  <!-- BLOCK 3: MECHANISM OF PROBLEM + REMOVE BLAME -->
+  <div class="section">
+    <h2>Why Polite Phone Calls Fail (And How One Statutory Letter Changes Everything)</h2>
+    <div class="mech-box">
+      
+      <p><strong>It isn't because you didn't argue hard enough.</strong> Tier-1 customer service representatives are literally measured on call duration and have <em>zero authority</em> to override billing, warranty, or deposit denials.</p>
+      <p>The moment you shift from phone calls to a dated, statute-citing <strong>Paper-Trail Escalation</strong> (Exhibit A&ndash;E evidence + certified notice + regulator copy line), your file leaves the script center and lands on an <strong>Executive Escalation Desk</strong> where settling costs them less than fighting.</p>
+      <p><strong>What this playbook does NOT do:</strong> Meridian Press is an educational publisher, not a law firm, and this does not replace an attorney for complex or criminal litigation. For everyday consumer disputes, Chapter 1 gives you the <strong>60-second 7-word Ctrl+F audit</strong> and 12 ready-to-send templates you can deploy today.</p>
+    
+    </div>
+  </div>
+
+  <!-- BLOCK 4: MECHANISM OF SOLUTION + WHAT'S INSIDE -->
+  <div class="section">
+    <h2>Inside The 28-Page 2026/2027 Defense Playbook</h2>
+    <p class="lead">Every single chapter is built for action &mdash; zero legalese filler, copy-paste templates ready in minutes:</p>
+    <ul class="list">
+      
+      <li><strong>Chapter 1 &mdash; The 10 Deadliest Fine-Print Traps Decoded (60-Second Quick Win):</strong> Forced arbitration, evergreen auto-renewals, illegal Magnuson-Moss warranty "void" stickers, and the 60-second <code>Ctrl+F</code> 7-word contract scan.</li>
+      <li><strong>Chapter 2 &mdash; The Exhibit A&ndash;E Paper-Trail Protocol:</strong> Assemble receipts, dates, and screenshots like a trial paralegal so executive escalation teams resolve your case fast.</li>
+      <li><strong>Chapter 3 &mdash; 12 Ready-to-Send Letters (12 Full Copy-Paste Pages):</strong> Arbitration 30-Day Opt-Out, Magnuson-Moss Warranty Demand, Fair Credit Billing Act Dispute, FDCPA Debt Validation, Security Deposit Demand, Auto-Renewal Refund, Insurance Appeal, 14-Day Small-Claims Demand, Late Freelancer Invoice, Hospital CPT Audit, DMCA Notice &amp; Regulator Cover.</li>
+      <li><strong>Chapters 4 &amp; 5 &mdash; Winning Small-Claims Court &amp; The 5-Level Corporate Escalation Ladder:</strong> Exact 90-second judge-ready opening script + CFPB, FTC, DOT &amp; State AG escalation paths.</li>
+      <li><strong>Chapters 6 &amp; 7 + Appendices A&ndash;C:</strong> <strong>50-state Small-Claims dollar caps &amp; filing windows</strong>, <strong>8 copy-paste AI contract-auditor prompts</strong>, and a printable 21-Day Recovery Tracker.</li>
+    
+    </ul>
+    <div class="cta-center">
+      <a class="btn-cta" href="https://whop.com/checkout/plan_0ZMM7YuvI7a16">I Want My 28-Page Small-Print Defense Playbook ($24) &rarr;</a>
+      <span class="cta-subnote">Instant PDF delivery via Whop &bull; One-time payment &bull; 30-Day Guarantee</span>
+    </div>
+  </div>
+
+  <!-- BLOCK 5: VALUE STACK & OBJECTION-KILLING BONUSES -->
+  <div class="section">
+    <h2>Everything You Unlock Today (Complete Value Stack)</h2>
+    <div class="stack-box">
+      
+      <div class="stack-row"><div><div class="stack-title">The Small-Print Defense Playbook (28-Page 2026/2027 Manual PDF)</div><div class="stack-desc">10 fine-print traps decoded, Exhibit A&ndash;E protocol &amp; 5-level escalation ladder.</div></div><div class="stack-val">$59 Value</div></div>
+      <div class="stack-row"><div><div class="stack-title">BONUS #1: 12 Complete Copy-Paste Statutory Dispute &amp; Demand Letters</div><div class="stack-desc">Kills the "I don't know how to write formal legal-style letters" objection.</div></div><div class="stack-val">$39 Value</div></div>
+      <div class="stack-row"><div><div class="stack-title">BONUS #2: 50-State Small-Claims Dollar Caps &amp; Filing Windows Reference Chart</div><div class="stack-desc">Instant lookup for every US state + exact federal regulator portal directory.</div></div><div class="stack-val">$19 Value</div></div>
+      <div class="stack-row"><div><div class="stack-title">BONUS #3: 8 Copy-Paste AI Contract &amp; Clause-Scanner Prompts</div><div class="stack-desc">Paste any lease, TOS, or agreement into ChatGPT/Claude to flag traps in 30 seconds.</div></div><div class="stack-val">$17 Value</div></div>
+    
+      <div class="stack-total">
+        <div><strong>Total Real-World Value:</strong></div>
+        <div><span class="strike">$134</span> <span class="now-price">$24 One-Time</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCK 6: PROOF / NAMED REVIEWS -->
+  <div class="section">
+    <h2>What Readers Are Saying</h2>
+    <div class="reviews-grid">
+      
+      <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"Used Letter #05 (Security Deposit Demand) via certified mail after my old property manager ghosted me for 45 days. Got a full $1,850 check in the mail six days later without ever stepping foot in court."</p></div><div class="author">Daniel R. <span>Software Engineer &bull; Texas</span></div></div>
+      <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"A dealership tried to void my powertrain warranty because I changed my own oil. Handed them Letter #02 citing Magnuson-Moss and the service manager approved the $2,400 repair the next morning."</p></div><div class="author">Kevin L. <span>Small Business Owner &bull; Illinois</span></div></div>
+      <div class="review-card"><div><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="quote">"The 50-state small-claims chart, Exhibit A&ndash;E binder structure, and the 8 AI prompts make this feel like a $199 legal-literacy workshop packed into a super clean 28-page PDF."</p></div><div class="author">Rachel S. <span>Independent Consultant &bull; North Carolina</span></div></div>
+    
+    </div>
+    <div class="cta-center">
+      <a class="btn-cta" href="https://whop.com/checkout/plan_0ZMM7YuvI7a16">Yes &mdash; Unlock The 28-Page Defense Playbook ($24)</a>
+    </div>
+  </div>
+
+  <!-- BLOCK 7: EDITORIAL AUTHORITY -->
+  <div class="section">
+    <h2>Who Built This Manual?</h2>
+    <div class="auth-box">
+      <strong>Published by Meridian Press &mdash; Research Desk of The Courtroom Files (@thecourtroomfilesusa).</strong> Built directly from documented federal consumer statutes, real small-claims procedures, and publicly filed corporate contract cases &mdash; written in plain English for everyday citizens.
+    </div>
+  </div>
+
+  <!-- BLOCK 8: 30-DAY GUARANTEE -->
+  <div class="section">
+    <div class="guar-box">
+      <div class="guar-badge">30-DAY<br>100%</div>
+      <div>
+        <h3>The Meridian Press 30-Day No-Questions-Asked Guarantee</h3>
+        <p>Download the 28-page Playbook, review all 12 ready-to-send letters, and test the 8 AI contract-scanner prompts on your own agreements for 30 days. If you don't feel this protects you many times over its $24 price, reply to your receipt email within 30 days for a full, 100% refund.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOCK 9: FINAL OFFER BOX (ZERO $9 CANNIBALIZATION) -->
+  <div class="price-box">
+    <div class="kicker">Complete 28-Page 2026/2027 Playbook + All 3 Bonuses &bull; Instant PDF</div>
+    <div class="price-big">$24 <span>USD &bull; One-Time</span></div>
+    <p class="sub" style="max-width:620px;margin:0 auto 22px">One single $24 payment unlocks all 12 copy-paste letters, the 50-state Small-Claims chart, 5-level escalation guide &amp; 8 AI prompts forever.</p>
+    <a class="btn-cta" href="https://whop.com/checkout/plan_0ZMM7YuvI7a16">Yes &mdash; Unlock Instant PDF Access Now ($24 One-Time) &rarr;</a>
+    <span class="cta-subnote">&#128274; Secure checkout via Whop &bull; Instant download on phone, tablet &amp; print &bull; Zero recurring fees</span>
+  </div>
+
+  <!-- BLOCK 10: SALES FAQ -->
+  <div class="section faq">
+    <h2>Frequently Asked Questions</h2>
+    
+      <details open><summary>What format is the Playbook, and how quickly can I send a letter?</summary><p>It is a cleanly formatted <strong>28-page instant-download PDF</strong> inside your private Meridian Press library on Whop. Copy-paste any of the 12 letters, plug in your dates/amounts, and send in under 15 minutes.</p></details>
+      <details><summary>Is this formal legal advice or a substitute for an attorney?</summary><p>No &mdash; Meridian Press is an educational publisher, not a law firm. This Playbook teaches everyday consumer documentation, statutory self-help letters, and contract literacy. For complex, criminal, or high-value disputes, always consult a licensed attorney in your state.</p></details>
+      <details><summary>Does it cover all 50 US states for Small-Claims Court?</summary><p>Yes! Appendix A includes a full 50-state reference table of typical small-claims dollar caps and written-contract filing windows alongside exact federal agency portals (CFPB, FTC, DOT, FCC).</p></details>
+      <details><summary>Is this a one-time payment or a subscription?</summary><p><strong>100% one-time payment ($24 USD).</strong> Zero recurring billing, lifetime PDF access, and backed by our 30-day guarantee.</p></details>
+      <details><summary>What if I want pre-signing checklists for leases, contractors, cars &amp; job offers?</summary><p>Right after checkout, you'll receive an optional one-time invite to add our companion <strong>41-Page Contract Shield &amp; Evidence Vault</strong> with 15 pre-signing checklists and 25 balanced redline clauses.</p></details>
+    
+    <div class="cta-center" style="margin-top:28px">
+      <a class="btn-cta" href="https://whop.com/checkout/plan_0ZMM7YuvI7a16">I'm Ready &mdash; Get My 12 Ready-to-Send Letters ($24)</a>
+    </div>
+  </div>
+
+  <footer>Meridian Press &bull; The Courtroom Files (@thecourtroomfilesusa)<br>Educational self-help &amp; consumer documentation reference only (not legal advice). Instant PDF delivery via Whop.</footer>
+</div>
+
+<div class="sticky-cta">
+  <a class="btn-cta" href="https://whop.com/checkout/plan_0ZMM7YuvI7a16">Get My Small-Print Defense Playbook ($24) &rarr;</a>
+</div>
+</body>
+</html>
