@@ -137,7 +137,7 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.
     <div class="cta-center"><a class="btn-cta" href="https://whop.com/checkout/plan_j9wTwUUq2CV0c">Ja &mdash; Sofort-Download des 30-Seiten-Handbuchs ($24)</a></div>
   </div>
   <div class="section"><h2>Wer steckt hinter diesem Handbuch?</h2><div class="auth-box"><strong>Herausgegeben von Meridian Press &mdash; Redaktion Deutschland Voran (@deutschlandvorandocs).</strong> Unabhängige Verbraucher- und Wirtschaftsrecherche auf Basis offizieller DACH-Daten (Destatis, Bundesnetzagentur, EZB) &mdash; 100 % werbefrei und ohne Konzern-Sponsoring.</div></div>
-  <div class="section"><div class="guar-box"><div class="guar-badge">30-DAY<br>100%</div><div><h3>30-Tage-100%-Zufriedenheitsgarantie</h3><p>Laden Sie das 30-Seiten-Handbuch herunter, testen Sie das 15-Minuten-Audit und alle 8 KI-Prompts volle 30 Tage lang. Wenn sich das Handbuch nicht um ein Vielfaches auszahlt, antworten Sie innerhalb von 30 Tagen auf Ihre Kauf-E-Mail für eine volle Rückerstattung.</p></div></div></div>
+  <div class="section"><div class="guar-box"><div class="guar-badge">30 TAGE<br>100%</div><div><h3>30-Tage-100%-Zufriedenheitsgarantie</h3><p>Laden Sie das 30-Seiten-Handbuch herunter, testen Sie das 15-Minuten-Audit und alle 8 KI-Prompts volle 30 Tage lang. Wenn Sie aus irgendeinem Grund innerhalb von 30 Tagen nicht zufrieden sind, antworten Sie einfach auf Ihre Kauf-E-Mail für eine 100-%-Rückerstattung &mdash; ohne Rückfragen.</p></div></div></div>
   <div class="price-box">
     <div class="kicker">Komplettes 30-Seiten-Handbuch 2026/2027 + Alle 3 Boni &bull; Sofort-PDF</div>
     <div class="price-big">$24 <span>USD</span></div>
@@ -152,7 +152,73 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.
       
     <div class="cta-center" style="margin-top:28px"><a class="btn-cta" href="https://whop.com/checkout/plan_j9wTwUUq2CV0c">Ich bin bereit &mdash; Sofort-Download starten ($24)</a></div>
   </div>
-  <footer>Meridian Press &bull; Deutschland Voran (@deutschlandvorandocs)<br>Unabhängiges Bildungshandbuch für Verbraucher &amp; Haushalte (keine Finanz- oder Steuerberatung). Sofort-PDF über Whop.</footer>
+  
+<!-- MERIDIAN_LEAD_CAPTURE_START -->
+<section class="section" id="meridian-lead-box" style="margin:36px auto;max-width:860px;">
+  <div style="background:linear-gradient(155deg,#121B2B 0%,#0E1420 100%);border:1.5px solid rgba(212,163,56,0.45);border-radius:14px;padding:24px 24px;box-shadow:0 12px 30px rgba(0,0,0,0.35);">
+    <div style="font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:#E5BE67;font-weight:700;margin-bottom:8px;">KOSTENLOSE RECHERCHE-UPDATES &amp; CHECKLISTEN</div>
+    <h2 style="border-left:none;padding-left:0;margin:0 0 8px 0;font-family:Georgia,serif;font-size:22px;color:#fff;">Kostenlose 1-Seiten-Zusammenfassung &amp; neue DACH-Updates per E-Mail</h2>
+    <p style="font-size:14.5px;color:#CBD5E1;margin:0 0 16px 0;line-height:1.55;">Noch nicht bereit für das komplette Handbuch? Tragen Sie Ihre E-Mail ein und erhalten Sie kostenlose Kurz-Checklisten sowie Hinweise auf neue Ausgaben 2026/2027. Kein Spam, jederzeit abmeldbar.</p>
+    <form class="mp-lead-form" data-channel="deutschland-voran" data-lang="de" data-magnet="research-briefing" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" aria-hidden="true">
+      <input type="email" name="email" required placeholder="Ihre E-Mail-Adresse..." style="flex:1 1 250px;padding:13px 15px;border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:#0A0F1A;color:#fff;font-size:15px;">
+      <button type="submit" style="padding:13px 22px;border-radius:8px;border:none;background:#D4A338;color:#0B0F17;font-weight:800;font-size:15px;cursor:pointer;">Kostenlos anmelden</button>
+    </form>
+    <p class="mp-lead-msg" style="margin:10px 0 0 0;font-size:13.5px;color:#34D399;display:none;"></p>
+  </div>
+</section>
+<script>
+(function(){
+  if(window.__mpLeadBound) return; window.__mpLeadBound = true;
+  document.addEventListener("submit", async function(e){
+    var form = e.target.closest(".mp-lead-form");
+    if(!form) return;
+    e.preventDefault();
+    var msg = form.parentElement.querySelector(".mp-lead-msg");
+    var btn = form.querySelector("button[type=submit]");
+    var email = (form.querySelector("input[name=email]").value || "").trim();
+    var trap = (form.querySelector("input[name=website]").value || "").trim();
+    if(!email || email.indexOf("@") < 1){ msg.style.display="block"; msg.style.color="#F87171"; msg.textContent="Bitte geben Sie eine gültige E-Mail-Adresse ein."; return; }
+    var orig = btn.textContent; btn.disabled = true; btn.textContent = "...";
+    try{
+      var res = await fetch("https://the-fine-print-playbook.netlify.app/.netlify/functions/lead", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          email: email,
+          website: trap,
+          channel: form.dataset.channel || "deutschland-voran",
+          language: form.dataset.lang || "de",
+          lead_magnet: form.dataset.magnet || "research-briefing",
+          page_url: location.href
+        })
+      });
+      if(!res.ok) throw new Error("HTTP " + res.status);
+      msg.style.display = "block"; msg.style.color = "#34D399";
+      msg.textContent = "Vielen Dank! Sie sind für die Meridian-Press-Updates angemeldet.";
+      form.reset();
+      if(form.dataset.download){
+        var a = document.createElement("a");
+        a.href = form.dataset.download;
+        a.setAttribute("download", "");
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        var dl = form.parentElement.querySelector(".mp-unlocked-dl");
+        if(dl) dl.style.display = "inline-block";
+      }
+    }catch(err){
+      msg.style.display = "block"; msg.style.color = "#F87171";
+      msg.textContent = "Network error — please try again in a moment.";
+    }finally{
+      btn.disabled = false; btn.textContent = orig;
+    }
+  });
+})();
+</script>
+<!-- MERIDIAN_LEAD_CAPTURE_END -->
+
+<footer>Meridian Press &bull; Deutschland Voran (@deutschlandvorandocs)<br>Unabhängiges Bildungshandbuch für Verbraucher &amp; Haushalte (keine Finanz- oder Steuerberatung). Sofort-PDF über Whop.</footer>
 </div>
 <div class="sticky-cta"><a class="btn-cta" href="https://whop.com/checkout/plan_j9wTwUUq2CV0c">Mein 30-Seiten DACH-Handbuch sichern ($24) &rarr;</a></div>
 </body>

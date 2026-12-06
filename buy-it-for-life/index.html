@@ -237,7 +237,7 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.
       <div class="guar-badge">30-DAY<br>100%</div>
       <div>
         <h3>The Meridian Press 30-Day No-Questions-Asked Guarantee</h3>
-        <p>Download the 30-page Directory, check the 20 Brand Zombies list, and run the 12-Point Scorecard on your next purchase. If avoiding even one disposable appliance doesn't pay for this guide 10x over within 30 days, reply to your receipt email for a fast, 100% refund.</p>
+        <p>Download the 30-page Buy-It-For-Life Directory, check the Brand Zombies list, and test the 12-Point Scorecard for 30 full days. If for any reason you are not satisfied within 30 days, reply to your receipt email for a 100% refund &mdash; no questions asked.</p>
       </div>
     </div>
   </div>
@@ -266,7 +266,73 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.
     </div>
   </div>
 
-  <footer>Meridian Press &bull; Forgotten American Factories (@forgottenamericanfactories_usa)<br>Independent consumer engineering &amp; industrial history reference. Instant PDF delivery via Whop.</footer>
+  
+<!-- MERIDIAN_LEAD_CAPTURE_START -->
+<section class="section" id="meridian-lead-box" style="margin:36px auto;max-width:860px;">
+  <div style="background:linear-gradient(155deg,#121B2B 0%,#0E1420 100%);border:1.5px solid rgba(212,163,56,0.45);border-radius:14px;padding:24px 24px;box-shadow:0 12px 30px rgba(0,0,0,0.35);">
+    <div style="font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:#E5BE67;font-weight:700;margin-bottom:8px;">FREE RESEARCH BRIEFINGS &amp; EDITION UPDATES</div>
+    <h2 style="border-left:none;padding-left:0;margin:0 0 8px 0;font-family:Georgia,serif;font-size:22px;color:#fff;">Get New Documentary Case Notes &amp; Free Checklists by Email</h2>
+    <p style="font-size:14.5px;color:#CBD5E1;margin:0 0 16px 0;line-height:1.55;">Not ready to buy today? Leave your email and we will send you our free 1-page summary sheet and updates when new 2026/2027 editions drop. Zero spam, unsubscribe anytime.</p>
+    <form class="mp-lead-form" data-channel="buy-it-for-life" data-lang="en" data-magnet="research-briefing" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" aria-hidden="true">
+      <input type="email" name="email" required placeholder="Enter your email address..." style="flex:1 1 250px;padding:13px 15px;border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:#0A0F1A;color:#fff;font-size:15px;">
+      <button type="submit" style="padding:13px 22px;border-radius:8px;border:none;background:#D4A338;color:#0B0F17;font-weight:800;font-size:15px;cursor:pointer;">Send Me Free Updates</button>
+    </form>
+    <p class="mp-lead-msg" style="margin:10px 0 0 0;font-size:13.5px;color:#34D399;display:none;"></p>
+  </div>
+</section>
+<script>
+(function(){
+  if(window.__mpLeadBound) return; window.__mpLeadBound = true;
+  document.addEventListener("submit", async function(e){
+    var form = e.target.closest(".mp-lead-form");
+    if(!form) return;
+    e.preventDefault();
+    var msg = form.parentElement.querySelector(".mp-lead-msg");
+    var btn = form.querySelector("button[type=submit]");
+    var email = (form.querySelector("input[name=email]").value || "").trim();
+    var trap = (form.querySelector("input[name=website]").value || "").trim();
+    if(!email || email.indexOf("@") < 1){ msg.style.display="block"; msg.style.color="#F87171"; msg.textContent="Please enter a valid email address."; return; }
+    var orig = btn.textContent; btn.disabled = true; btn.textContent = "...";
+    try{
+      var res = await fetch("https://the-fine-print-playbook.netlify.app/.netlify/functions/lead", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          email: email,
+          website: trap,
+          channel: form.dataset.channel || "buy-it-for-life",
+          language: form.dataset.lang || "en",
+          lead_magnet: form.dataset.magnet || "research-briefing",
+          page_url: location.href
+        })
+      });
+      if(!res.ok) throw new Error("HTTP " + res.status);
+      msg.style.display = "block"; msg.style.color = "#34D399";
+      msg.textContent = "You are subscribed! Check your inbox for our next Meridian Press briefing.";
+      form.reset();
+      if(form.dataset.download){
+        var a = document.createElement("a");
+        a.href = form.dataset.download;
+        a.setAttribute("download", "");
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        var dl = form.parentElement.querySelector(".mp-unlocked-dl");
+        if(dl) dl.style.display = "inline-block";
+      }
+    }catch(err){
+      msg.style.display = "block"; msg.style.color = "#F87171";
+      msg.textContent = "Network error — please try again in a moment.";
+    }finally{
+      btn.disabled = false; btn.textContent = orig;
+    }
+  });
+})();
+</script>
+<!-- MERIDIAN_LEAD_CAPTURE_END -->
+
+<footer>Meridian Press &bull; Forgotten American Factories (@forgottenamericanfactories_usa)<br><strong>Independent Editorial Disclaimer:</strong> Independent consumer-engineering and industrial-history reference. Not affiliated with, sponsored by, or endorsed by any listed brand or manufacturer; product specifications, materials, and warranties may change over time. Instant PDF delivery via Whop.</footer>
 </div>
 
 <div class="sticky-cta">

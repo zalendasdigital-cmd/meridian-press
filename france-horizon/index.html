@@ -137,7 +137,7 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.
     <div class="cta-center"><a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Oui &mdash; Accéder Immédiatement au Manuel PDF ($24)</a></div>
   </div>
   <div class="section"><h2>Qui Publie Ce Manuel ?</h2><div class="auth-box"><strong>Édité par Meridian Press &mdash; Rédaction France Horizon (@francehorizondocs).</strong> Travail documentaire indépendant appuyé exclusivement sur les rapports publics (RTE, INSEE, Cour des comptes, BCE) &mdash; zéro sponsoring de fournisseur d'énergie ou de banque.</div></div>
-  <div class="section"><div class="guar-box"><div class="guar-badge">30-DAY<br>100%</div><div><h3>Garantie Satisfaction 100 % Pendant 30 Jours</h3><p>Téléchargez le manuel de 32 pages, réalisez l'audit de 15 minutes ce soir et testez les prompts IA pendant 30 jours complets. Si vous n'êtes pas pleinement satisfait, répondez simplement à votre e-mail de confirmation sous 30 jours pour un remboursement intégral.</p></div></div></div>
+  <div class="section"><div class="guar-box"><div class="guar-badge">30 JOURS<br>100%</div><div><h3>Garantie Satisfaction 100 % Pendant 30 Jours</h3><p>Téléchargez le manuel de 32 pages, réalisez l'audit de 15 minutes et testez les prompts IA pendant 30 jours complets. Si pour une quelconque raison vous n'êtes pas satisfait sous 30 jours, répondez simplement à votre e-mail de confirmation pour un remboursement intégral à 100 %, sans aucune question.</p></div></div></div>
   <div class="price-box">
     <div class="kicker">Manuel Complet 32 Pages 2026/2027 + 3 Bonus &bull; PDF Immédiat</div>
     <div class="price-big">$24 <span>USD</span></div>
@@ -152,7 +152,73 @@ footer{margin-top:52px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.
       
     <div class="cta-center" style="margin-top:28px"><a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Je Suis Prêt &mdash; Télécharger Mon Manuel ($24)</a></div>
   </div>
-  <footer>Meridian Press &bull; France Horizon (@francehorizondocs)<br>Guide pédagogique indépendant d'économie domestique et d'énergie (hors conseil réglementé AMF/ORIAS). Livraison PDF via Whop.</footer>
+  
+<!-- MERIDIAN_LEAD_CAPTURE_START -->
+<section class="section" id="meridian-lead-box" style="margin:36px auto;max-width:860px;">
+  <div style="background:linear-gradient(155deg,#121B2B 0%,#0E1420 100%);border:1.5px solid rgba(212,163,56,0.45);border-radius:14px;padding:24px 24px;box-shadow:0 12px 30px rgba(0,0,0,0.35);">
+    <div style="font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:#E5BE67;font-weight:700;margin-bottom:8px;">NOTES DOCUMENTAIRES &amp; CHECKLISTS GRATUITES</div>
+    <h2 style="border-left:none;padding-left:0;margin:0 0 8px 0;font-family:Georgia,serif;font-size:22px;color:#fff;">Recevez notre fiche de synthèse gratuite et les mises à jour par e-mail</h2>
+    <p style="font-size:14.5px;color:#CBD5E1;margin:0 0 16px 0;line-height:1.55;">Pas encore prêt à acheter ? Laissez votre e-mail pour recevoir nos fiches pratiques gratuites et être averti des mises à jour 2026/2027. Zéro spam, désinscription en 1 clic.</p>
+    <form class="mp-lead-form" data-channel="france-horizon" data-lang="fr" data-magnet="research-briefing" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" aria-hidden="true">
+      <input type="email" name="email" required placeholder="Votre adresse e-mail..." style="flex:1 1 250px;padding:13px 15px;border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:#0A0F1A;color:#fff;font-size:15px;">
+      <button type="submit" style="padding:13px 22px;border-radius:8px;border:none;background:#D4A338;color:#0B0F17;font-weight:800;font-size:15px;cursor:pointer;">Recevoir gratuitement</button>
+    </form>
+    <p class="mp-lead-msg" style="margin:10px 0 0 0;font-size:13.5px;color:#34D399;display:none;"></p>
+  </div>
+</section>
+<script>
+(function(){
+  if(window.__mpLeadBound) return; window.__mpLeadBound = true;
+  document.addEventListener("submit", async function(e){
+    var form = e.target.closest(".mp-lead-form");
+    if(!form) return;
+    e.preventDefault();
+    var msg = form.parentElement.querySelector(".mp-lead-msg");
+    var btn = form.querySelector("button[type=submit]");
+    var email = (form.querySelector("input[name=email]").value || "").trim();
+    var trap = (form.querySelector("input[name=website]").value || "").trim();
+    if(!email || email.indexOf("@") < 1){ msg.style.display="block"; msg.style.color="#F87171"; msg.textContent="Veuillez saisir une adresse e-mail valide."; return; }
+    var orig = btn.textContent; btn.disabled = true; btn.textContent = "...";
+    try{
+      var res = await fetch("https://the-fine-print-playbook.netlify.app/.netlify/functions/lead", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+          email: email,
+          website: trap,
+          channel: form.dataset.channel || "france-horizon",
+          language: form.dataset.lang || "fr",
+          lead_magnet: form.dataset.magnet || "research-briefing",
+          page_url: location.href
+        })
+      });
+      if(!res.ok) throw new Error("HTTP " + res.status);
+      msg.style.display = "block"; msg.style.color = "#34D399";
+      msg.textContent = "Merci ! Votre inscription aux notes Meridian Press est confirmée.";
+      form.reset();
+      if(form.dataset.download){
+        var a = document.createElement("a");
+        a.href = form.dataset.download;
+        a.setAttribute("download", "");
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        var dl = form.parentElement.querySelector(".mp-unlocked-dl");
+        if(dl) dl.style.display = "inline-block";
+      }
+    }catch(err){
+      msg.style.display = "block"; msg.style.color = "#F87171";
+      msg.textContent = "Network error — please try again in a moment.";
+    }finally{
+      btn.disabled = false; btn.textContent = orig;
+    }
+  });
+})();
+</script>
+<!-- MERIDIAN_LEAD_CAPTURE_END -->
+
+<footer>Meridian Press &bull; France Horizon (@francehorizondocs)<br>Guide pédagogique indépendant d'économie domestique et d'énergie (hors conseil réglementé AMF/ORIAS). Livraison PDF via Whop.</footer>
 </div>
 <div class="sticky-cta"><a class="btn-cta" href="https://whop.com/checkout/plan_QOGSWvBxMe5mC">Obtenir Mon Manuel 32 Pages ($24) &rarr;</a></div>
 </body>
